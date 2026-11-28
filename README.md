@@ -68,6 +68,7 @@ My Leetcode problem submissions
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -356,6 +357,7 @@ My Leetcode problem submissions
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/MITHULESH07/leetcode-submissions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -438,6 +440,7 @@ My Leetcode problem submissions
 | [2567-minimum-score-by-changing-two-elements](https://github.com/MITHULESH07/leetcode-submissions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/MITHULESH07/leetcode-submissions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
